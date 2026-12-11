@@ -10,11 +10,11 @@ Milestones in order. Each one ends in a state that builds, and gets its own comm
 **Done when:** `./gradlew assembleDebug` succeeds and the empty app opens on an emulator.
 
 ## M2: Game logic
-- [ ] Types for the player mark and the game result (`enum` / `sealed`).
-- [ ] Board, making a move, switching turns.
-- [ ] Win detection (rows, columns, diagonals) and draw detection.
-- [ ] Ignore moves on a filled cell or after the game is over.
-- [ ] Unit tests for all of the above.
+- [x] Types for the player mark and the game result (`enum` / `sealed`).
+- [x] Board, making a move, switching turns.
+- [x] Win detection (rows, columns, diagonals) and draw detection.
+- [x] Ignore moves on a filled cell or after the game is over.
+- [x] Unit tests for all of the above.
 
 **Done when:** the logic has no Android or Compose imports and the unit tests pass.
 
