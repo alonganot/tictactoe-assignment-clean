@@ -5,7 +5,7 @@ A mobile Tic-Tac-Toe game for Mobile Application course in Colman
 1. Open the project folder in Android Studio and let Gradle sync.
 2. Pick an emulator or a connected device and press **Run**.
 
-To build from the command line:
+To build from the command line, Gradle needs Java and the Android SDK. If they are not set up, first set `JAVA_HOME` to the `jbr` folder inside your Android Studio installation, and `ANDROID_HOME` to your SDK folder (not needed if `local.properties` exists). Then run:
 
 ```
 ./gradlew assembleDebug

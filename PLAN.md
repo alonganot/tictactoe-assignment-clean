@@ -19,6 +19,7 @@ Milestones in order. Each one ends in a state that builds, and gets its own comm
 **Done when:** the logic has no Android or Compose imports and the unit tests pass.
 
 ## M3: ViewModel
+- [ ] Get approval to add `lifecycle-viewmodel-compose` and `lifecycle-runtime-compose` (needed for `viewModel()` and `collectAsStateWithLifecycle()`).
 - [ ] A UI state with the board, current player and result.
 - [ ] A `ViewModel` that exposes it as a `StateFlow`.
 - [ ] Actions: tap a cell, play again.
