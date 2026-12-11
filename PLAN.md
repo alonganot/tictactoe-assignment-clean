@@ -44,9 +44,9 @@ Milestones in order. Each one ends in a state that builds, and gets its own comm
 ## M6: Submission
 - [x] `REVIEW_LOG.md` has at least 3 entries (add them as they happen, not at the end).
 - [x] Record a 1-3 minute screen recording and put the link in `README.md`.
-- [ ] GitHub repo is private and the lecturer is invited.
+- [x] GitHub repo is private and the lecturer is invited.
 - [x] No secrets in git.
 - [x] Fill in the course AI declaration form.
-- [ ] Tag the submitted commit `a1` and push the tag.
+- [x] Tag the submitted commit `a1` and push the tag.
 
 **Done when:** everything is pushed before Thursday 23:59 of the last week of the semester.
