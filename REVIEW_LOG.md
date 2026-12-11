@@ -11,3 +11,5 @@ Things the agent got wrong (at least 3 are required before submitting).
 | 5 | Wrote `.gitattributes` that pinned line endings for `gradlew` but not `gradlew.bat`. | Ran `/code-review`. | Added `*.bat text eol=crlf`. |
 | 6 | Kept an unused import in `Theme.kt` and an unused `colors.xml` from the template. | Ran `/code-review`. | Removed both. |
 | 7 | Told us to use "File > Sync Project with Gradle Files", but that option was not in our menu because Android Studio had not linked the folder as a Gradle project. | The option was missing from the File menu. | Linked the Gradle project, then recreated the `.idea` settings and reopened the folder. |
+| 8 | Dropped the space in `={` on the `activity-compose` line of `libs.versions.toml` while adding the lifecycle libraries. | Ran `/code-review`. | Restored the space. |
+| 9 | Reused the version key `lifecycleRuntimeKtx` for two more lifecycle libraries, so its name was misleading. | Ran `/code-review`. | Renamed the key to `lifecycle`. |
