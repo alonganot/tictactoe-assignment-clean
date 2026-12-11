@@ -27,9 +27,9 @@ Milestones in order. Each one ends in a state that builds, and gets its own comm
 **Done when:** the project builds and the tests pass.
 
 ## M4: UI
-- [ ] Stateless composables: status text, 3x3 board, **Play again** button (only when the game is over).
-- [ ] Screen composable that collects the state with `collectAsStateWithLifecycle()`.
-- [ ] All user-facing text in `strings.xml`.
+- [x] Stateless composables: status text, 3x3 board, **Play again** button (only when the game is over).
+- [x] Screen composable that collects the state with `collectAsStateWithLifecycle()`.
+- [x] All user-facing text in `strings.xml`.
 
 **Done when:** a full game can be played to X wins, O wins and a draw, and restarted.
 
