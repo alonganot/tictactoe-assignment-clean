@@ -46,7 +46,7 @@ Milestones in order. Each one ends in a state that builds, and gets its own comm
 - [x] Record a 1-3 minute screen recording and put the link in `README.md`.
 - [ ] GitHub repo is private and the lecturer is invited.
 - [x] No secrets in git.
-- [ ] Fill in the course AI declaration form.
+- [x] Fill in the course AI declaration form.
 - [ ] Tag the submitted commit `a1` and push the tag.
 
 **Done when:** everything is pushed before Thursday 23:59 of the last week of the semester.
