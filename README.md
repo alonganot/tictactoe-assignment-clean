@@ -12,4 +12,4 @@ To build from the command line, Gradle needs Java and the Android SDK. If they a
 ```
 
 ## Screen recording
-TODO: add a link to a 1-3 minute recording (a link, not the video file).
+[Watch the screen recording](https://drive.google.com/file/d/1CJIzgpyxwJSmnAL5ZQmq29nA8RcF6Kih/view?usp=sharing)
