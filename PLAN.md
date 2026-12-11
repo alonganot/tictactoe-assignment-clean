@@ -3,9 +3,9 @@
 Milestones in order. Each one ends in a state that builds, and gets its own commit. `SPEC.md` says what to build, `CLAUDE.md` says how.
 
 ## M1: Project setup
-- [ ] Create an Android Studio project (Empty Activity, Kotlin, Compose, Material 3) in the repo root.
-- [ ] Keep the existing `.md` files and `.gitignore`.
-- [ ] Check that no XML layouts and no extra libraries were added.
+- [x] Create an Android Studio project (Empty Activity, Kotlin, Compose, Material 3) in the repo root.
+- [x] Keep the existing `.md` files and `.gitignore`.
+- [x] Check that no XML layouts and no extra libraries were added.
 
 **Done when:** `./gradlew assembleDebug` succeeds and the empty app opens on an emulator.
 
