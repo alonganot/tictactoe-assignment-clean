@@ -34,10 +34,10 @@ Milestones in order. Each one ends in a state that builds, and gets its own comm
 **Done when:** a full game can be played to X wins, O wins and a draw, and restarted.
 
 ## M5: Verification
-- [ ] Rotate mid-game and after a game ends: board, turn and result stay.
-- [ ] Check that the board fits on screen in portrait and landscape.
-- [ ] Go through every line of `SPEC.md`.
-- [ ] Both partners can explain every line of the code.
+- [x] Rotate mid-game and after a game ends: board, turn and result stay.
+- [x] Check that the board fits on screen in portrait and landscape.
+- [x] Go through every line of `SPEC.md`.
+- [x] Both partners can explain every line of the code.
 
 **Done when:** all of the above passes on an emulator or device.
 
