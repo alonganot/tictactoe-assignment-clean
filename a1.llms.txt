@@ -1,6 +1,6 @@
 # A1 Tic Tac Toe
 
-> Assignment 1 brief. Mobile Application Development (681180), Colman College, 2026-27 Fall semester. Lecturer: Tal Zion. Android with Jetpack Compose and agentic development with Claude Code. Pairs · Out after L4 · Due before L6 · Stands alone. This file is the whole brief as text, for coding agents.
+> Assignment 1 brief. Mobile Application Development (681180), Colman College, 2026-27 Fall semester. Lecturer: Tal Zion. Android with Jetpack Compose and agentic development with Claude Code. Pairs · Out after L4 · Due Thursday night (23:59), last week of the semester · Stands alone. This file is the whole brief as text, for coding agents.
 
 How to use it: put this file in your project and ask your agent, for example "Read llms.txt and turn the requirements into a checklist for SPEC.md" or "Which grading points does my app not meet yet?". The brief is the reference: if the agent and the brief disagree, the brief wins. You must still understand every line you submit.
 
