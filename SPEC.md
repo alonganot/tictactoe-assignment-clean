@@ -1,7 +1,7 @@
 # SPEC: Tic Tac Toe (A1)
 
 ## What we are building
-A two-player Tic Tac Toe game for one Android device, built with Jetpack Compose and Material 3. Two people take turns on the same screen.
+A two-player Tic Tac Toe game for one Android device, built with Jetpack Compose and Material 3 only (no XML layouts). Two people take turns on the same screen.
 
 ## Rules and behavior
 - 3x3 board. Player 1 is **X** and always starts. Player 2 is **O**.

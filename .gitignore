@@ -1,0 +1,23 @@
+# Gradle and build output
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+
+# Secrets and local config
+local.properties
+google-services.json
+*.jks
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db

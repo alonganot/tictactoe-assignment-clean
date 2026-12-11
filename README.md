@@ -1,2 +1,15 @@
 # tictactoe-assignment
 A mobile Tic-Tac-Toe game for Mobile Application course in Colman
+
+## How to run
+1. Open the project folder in Android Studio and let Gradle sync.
+2. Pick an emulator or a connected device and press **Run**.
+
+To build from the command line:
+
+```
+./gradlew assembleDebug
+```
+
+## Screen recording
+TODO: add a link to a 1-3 minute recording (a link, not the video file).
