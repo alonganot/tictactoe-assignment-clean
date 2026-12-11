@@ -13,6 +13,8 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -29,7 +31,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
@@ -81,10 +85,19 @@ private fun GameContent(
                 Board(
                     board = state.board,
                     onCellClick = onCellClick,
-                    modifier = Modifier.aspectRatio(1f, matchHeightConstraintsFirst = true),
+                    // The equal weights mean the board can never squeeze out the column.
+                    modifier = Modifier
+                        .weight(1f, fill = false)
+                        .aspectRatio(1f),
                 )
                 Column(
-                    modifier = Modifier.widthIn(max = 320.dp),
+                    // Scrolls, so Play again is reachable in a short window.
+                    modifier = Modifier
+                        .weight(1f, fill = false)
+                        .widthIn(max = 320.dp)
+                        .verticalScroll(rememberScrollState())
+                        // Scrolling clips its content, so leave room for the card shadow.
+                        .padding(16.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(24.dp),
                 ) {
@@ -176,6 +189,8 @@ private fun StatusText(currentPlayer: Player, result: GameResult) {
     }
     Text(
         text = text,
+        // Screen readers announce the new text when it changes.
+        modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
         style = MaterialTheme.typography.headlineSmall,
         fontWeight = FontWeight.Bold,
     )
@@ -214,12 +229,20 @@ private fun Board(
             Row(modifier = Modifier.weight(1f)) {
                 repeat(3) { column ->
                     val index = row * 3 + column
+                    val mark = board[index]
+                    val description = stringResource(
+                        R.string.cell_description,
+                        row + 1,
+                        column + 1,
+                        if (mark == null) stringResource(R.string.cell_empty) else playerName(mark),
+                    )
                     Cell(
-                        mark = board[index],
+                        mark = mark,
                         onClick = { onCellClick(index) },
                         modifier = Modifier
                             .weight(1f)
-                            .fillMaxHeight(),
+                            .fillMaxHeight()
+                            .semantics { contentDescription = description },
                     )
                 }
             }
@@ -248,14 +271,7 @@ private fun Mark(player: Player) {
         Player.X -> MaterialTheme.colorScheme.tertiary
         Player.O -> MaterialTheme.colorScheme.primary
     }
-    // A drawing has no text, so name it for screen readers.
-    val name = playerName(player)
-
-    Canvas(
-        modifier = Modifier
-            .fillMaxSize()
-            .semantics { contentDescription = name },
-    ) {
+    Canvas(modifier = Modifier.fillMaxSize()) {
         val width = size.minDimension * 0.13f
         val radius = size.minDimension * 0.23f
         when (player) {

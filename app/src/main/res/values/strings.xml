@@ -3,6 +3,8 @@
     <string name="subtitle">Jetpack Compose</string>
     <string name="mark_x">X</string>
     <string name="mark_o">O</string>
+    <string name="cell_description">Row %1$d, column %2$d: %3$s</string>
+    <string name="cell_empty">empty</string>
     <string name="status_turn">%1$s\'s turn</string>
     <string name="status_win">%1$s wins</string>
     <string name="status_draw">Draw</string>
